@@ -775,6 +775,17 @@
       "enabled": true,
       "notes": "coreload.com. Ubuntu 24.04, 2 AMD Zen 5 cores with SMT (4 vCPU), 8 GB, 100 GB NVMe, a fresh KVM microVM per job. Billed per second, no plan or seat fee. Top-ups of $10 or more get matched with the same again in credit, which halves the effective rate to $0.0019.",
       "pricing_source": "https://coreload.com/pricing/"
+    },
+    {
+      "provider": "bead",
+      "name": "bead",
+      "label": "bead",
+      "arch": "x64",
+      "price_per_minute": 0.006,
+      "billing": {"increment_seconds": 1},
+      "enabled": true,
+      "notes": "4 vCPU / 8 GiB Linux runner. Billed per second.",
+      "pricing_source": "https://bead.run/pricing.json"
     }
   ]
 }
